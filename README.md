@@ -66,7 +66,7 @@ const johan = {
 | ⛽ [**Carburant Tracker**](https://carburant.johandev.com/) | Fuel price tracker for 10,000+ French stations, built on public open data | TanStack Start · PostgreSQL · Docker |
 | 📰 [**Blog**](https://blog.johandev.com/en) | Bilingual newsroom on tech, AI agents and self-hosting, on a publishing engine I built | TanStack Start · SQLite · MCP |
 | 🔌 [**switch-inform-bridge**](https://github.com/JohanDevl/switch-inform-bridge) | Makes a NETGEAR switch show up in UniFi Network, without flashing or replacing it | Rust · Docker |
-| 📬 [**Rustlook**](https://github.com/JohanDevl/rustlook) | Native, keyboard-first Outlook (Microsoft 365) client for Windows, Linux and macOS — unofficial, early development | Rust · GPUI |
+| 📬 [**Rustlook**](https://rustlook.johandev.com) | Native, keyboard-first Outlook (Microsoft 365) client for Windows, Linux and macOS — unofficial, early development | Rust · GPUI |
 | 🦀 [**crust-seed**](https://github.com/JohanDevl/crust-seed) | Full Rust rewrite of cross-seed — single static binary, web UI, Docker image | Rust · TypeScript · Docker |
 | ⌨️ [**Klef**](https://github.com/JohanDevl/Klef) | macOS menu bar app that switches the keyboard layout based on the physical keyboard you type on | Swift |
 | 📺 [**tv-launcher**](https://github.com/JohanDevl/tv-launcher) | Dark, quiet and fast home screen for Android TV | Kotlin · Jetpack Compose for TV |
