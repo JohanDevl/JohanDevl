@@ -62,18 +62,23 @@ const johan = {
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| 🎓 [**Exams Viewer**](https://exams-viewer.johandev.com/) | Practice platform for IT certifications with 20+ exam paths | TanStack Start · PostgreSQL · Docker |
-| ⛽ [**Carburant Tracker**](https://carburant.johandev.com/) | Fuel price tracker for 10,000+ French stations, built on public open data | Next.js · PostgreSQL · Docker |
+| 🎓 [**Exams Viewer**](https://exams-viewer.app) | Practice platform for IT certifications: 20+ exam paths and thousands of questions | TanStack Start · PostgreSQL · Docker |
+| ⛽ [**Carburant Tracker**](https://carburant.johandev.com/) | Fuel price tracker for 10,000+ French stations, built on public open data | TanStack Start · PostgreSQL · Docker |
+| 📰 [**Blog**](https://blog.johandev.com/en) | Bilingual newsroom on tech, AI agents and self-hosting, on a publishing engine I built | TanStack Start · SQLite · MCP |
+| 🔌 [**switch-inform-bridge**](https://github.com/JohanDevl/switch-inform-bridge) | Makes a NETGEAR switch show up in UniFi Network, without flashing or replacing it | Rust · Docker |
+| 📬 [**Rustlook**](https://github.com/JohanDevl/rustlook) | Native, keyboard-first Outlook (Microsoft 365) client for Windows, Linux and macOS — unofficial, early development | Rust · GPUI |
 | 🦀 [**crust-seed**](https://github.com/JohanDevl/crust-seed) | Full Rust rewrite of cross-seed — single static binary, web UI, Docker image | Rust · TypeScript · Docker |
-| ⌨️ [**Klef**](https://github.com/JohanDevl/Klef) | macOS menu bar app that switches input source based on the physical keyboard you type on | Swift |
-| 📺 [**tv-launcher**](https://github.com/JohanDevl/tv-launcher) | Modern, fast Android TV launcher | Kotlin · Jetpack Compose for TV |
-| 🎙️ [**MacWhisper for Raycast**](https://github.com/JohanDevl/MacWhisper-Raycast) | On-device transcription, subtitles, model management and Raycast AI tools | TypeScript · Raycast API |
-| 🎬 [**Radarr for Raycast**](https://www.raycast.com/xjo_nd/radarr?via=johan) · [**Sonarr for Raycast**](https://github.com/JohanDevl/Sonarr-Raycast) | Manage your movie & TV libraries straight from Raycast | TypeScript · Raycast API |
+| ⌨️ [**Klef**](https://github.com/JohanDevl/Klef) | macOS menu bar app that switches the keyboard layout based on the physical keyboard you type on | Swift |
+| 📺 [**tv-launcher**](https://github.com/JohanDevl/tv-launcher) | Dark, quiet and fast home screen for Android TV | Kotlin · Jetpack Compose for TV |
+| 🎙️ [**MacWhisper for Raycast**](https://www.raycast.com/xjo_nd/macwhisper?via=johan) | On-device transcription, subtitles, AI summaries and folder watching | TypeScript · Raycast API |
+| 📄 [**Stirling PDF for Raycast**](https://www.raycast.com/xjo_nd/stirling-pdf?via=johan) | Compress, merge, split, OCR, convert and sign PDF files, on the cloud API or your own server | TypeScript · Raycast API |
+| 🛰️ [**Unharnessed for Raycast**](https://www.raycast.com/xjo_nd/unharnessed?via=johan) | Launch and monitor long-running coding agent goals, with menu bar and widgets | TypeScript · Raycast API |
+| 🎬 [**Radarr for Raycast**](https://www.raycast.com/xjo_nd/radarr?via=johan) · [**Sonarr for Raycast**](https://github.com/JohanDevl/Sonarr-Raycast) | Manage your movie & TV libraries straight from Raycast (Sonarr as a contributor) | TypeScript · Raycast API |
 | ☄️ [**Comet for Raycast**](https://www.raycast.com/xjo_nd/comet?via=johan) | Search, quick actions and AI integrations for the Comet browser | TypeScript · AppleScript |
 | 📝 [**Markdown Preview for Raycast**](https://www.raycast.com/xjo_nd/markdown-preview?via=johan) | Real-time Markdown preview with syntax highlighting | TypeScript · Raycast API |
 | 🎞️ [**Export Trakt 4 Letterboxd**](https://github.com/JohanDevl/Export_Trakt_4_Letterboxd) | Export Trakt.tv movie lists to Letterboxd-compatible CSV | Go · Docker |
-| 🎮 [**mkxp-z for PS Vita**](https://github.com/JohanDevl/mkxp-z-vita/tree/vita) | PS Vita port of the open-source RPG Maker XP / VX / VX Ace player | C++ · Ruby · OpenGL ES |
 | 📚 [**Aidoku French Sources**](https://aidoku-french-sources.johandev.com/) | French manga sources for the Aidoku iOS app | Rust |
+| 🎮 [**mkxp-z for PS Vita**](https://github.com/JohanDevl/mkxp-z-vita/tree/vita) | PS Vita port of the open-source RPG Maker XP / VX / VX Ace player | C++ · Ruby · OpenGL ES |
 
 <sub>More on <a href="https://johandev.com/#projects">johandev.com</a> · all my Raycast extensions on <a href="https://johandev.com/raycast">the Raycast Store</a></sub>
 
@@ -134,6 +139,7 @@ _I use AI agents and LLMs every day — at work and on personal projects — fro
 ## 🌐 Let's Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://johandev.com)
+[![Blog](https://img.shields.io/badge/Blog-F97316?style=for-the-badge&logo=rss&logoColor=white)](https://blog.johandev.com/en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://johandev.com/linkedin)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://johandev.com/x)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://johandev.com/instagram)
